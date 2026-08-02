@@ -20,13 +20,7 @@ public class LabPayload {
 				+ "}";
 		
 	}
-	public static String deletePayLoad1(String id)
-	{
-		return "{\r\n"
-				+ "    \"ID\": \""+id+"\"\r\n"
-				+ "}";
-		
-	}
+	
 
 	
 
